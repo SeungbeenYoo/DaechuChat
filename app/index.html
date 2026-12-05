@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5E1A14">
+<title>대추챗</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2260%2044%20500%20486%22%20width%3D%22500%22%20height%3D%22486%22%3E%0A%0A%3Cg%20transform%3D%22translate%2870%2070%29%20scale%28.92%29%22%3E%0A%20%20%3Cg%20class%3D%22mascot%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M232%20128%20C%20236%2092%2C%20252%2070%2C%20278%2058%22%20fill%3D%22none%22%20stroke%3D%22%236B3E22%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M262%2074%20C%20300%2034%2C%20360%2040%2C%20382%2070%20C%20344%2098%2C%20292%20100%2C%20262%2074%20Z%22%20fill%3D%22%237BA84A%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M272%2074%20C%20310%2066%2C%20340%2066%2C%20370%2070%22%20fill%3D%22none%22%20stroke%3D%22%235E8A33%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22300%22%20rx%3D%22158%22%20ry%3D%22182%22%20fill%3D%22%23A8322A%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M330%20170%20C%20400%20240%2C%20400%20380%2C%20320%20450%20C%20380%20360%2C%20380%20260%2C%20330%20170%20Z%22%20fill%3D%22%235E1A14%22%20opacity%3D%22.35%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22168%22%20cy%3D%22196%22%20rx%3D%2234%22%20ry%3D%2252%22%20transform%3D%22rotate%2828%20168%20196%29%22%20fill%3D%22%23fff%22%20opacity%3D%22.35%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22184%22%20cy%3D%22300%22%20rx%3D%2217%22%20ry%3D%2222%22%20fill%3D%22%232A1812%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22290%22%20cy%3D%22300%22%20rx%3D%2217%22%20ry%3D%2222%22%20fill%3D%22%232A1812%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22296%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22146%22%20cy%3D%22348%22%20rx%3D%2226%22%20ry%3D%2215%22%20fill%3D%22%23F49A8B%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22328%22%20cy%3D%22348%22%20rx%3D%2226%22%20ry%3D%2215%22%20fill%3D%22%23F49A8B%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M214%20340%20Q%20237%20366%20260%20340%22%20fill%3D%22none%22%20stroke%3D%22%232A1812%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%3C/g%3E%0A%20%20%3Cg%20class%3D%22bubble%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M372%2092%20h118%20a34%2034%200%200%201%2034%2034%20v34%20a34%2034%200%200%201%20-34%2034%20h-70%20l-30%2026%20l4%20-26%20h-22%20a34%2034%200%200%201%20-34%20-34%20v-34%20a34%2034%200%200%201%2034%20-34%20z%22%20fill%3D%22%23FBF6EE%22%20stroke%3D%22%235E1A14%22%20stroke-width%3D%229%22%20stroke-linejoin%3D%22round%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22398%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%235E1A14%22/%3E%3Ccircle%20cx%3D%22431%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%23A8322A%22/%3E%3Ccircle%20cx%3D%22464%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%235E1A14%22/%3E%0A%20%20%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2260%2044%20500%20486%22%20width%3D%22500%22%20height%3D%22486%22%3E%0A%0A%3Cg%20transform%3D%22translate%2870%2070%29%20scale%28.92%29%22%3E%0A%20%20%3Cg%20class%3D%22mascot%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M232%20128%20C%20236%2092%2C%20252%2070%2C%20278%2058%22%20fill%3D%22none%22%20stroke%3D%22%236B3E22%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M262%2074%20C%20300%2034%2C%20360%2040%2C%20382%2070%20C%20344%2098%2C%20292%20100%2C%20262%2074%20Z%22%20fill%3D%22%237BA84A%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M272%2074%20C%20310%2066%2C%20340%2066%2C%20370%2070%22%20fill%3D%22none%22%20stroke%3D%22%235E8A33%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22236%22%20cy%3D%22300%22%20rx%3D%22158%22%20ry%3D%22182%22%20fill%3D%22%23A8322A%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M330%20170%20C%20400%20240%2C%20400%20380%2C%20320%20450%20C%20380%20360%2C%20380%20260%2C%20330%20170%20Z%22%20fill%3D%22%235E1A14%22%20opacity%3D%22.35%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22168%22%20cy%3D%22196%22%20rx%3D%2234%22%20ry%3D%2252%22%20transform%3D%22rotate%2828%20168%20196%29%22%20fill%3D%22%23fff%22%20opacity%3D%22.35%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22184%22%20cy%3D%22300%22%20rx%3D%2217%22%20ry%3D%2222%22%20fill%3D%22%232A1812%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22290%22%20cy%3D%22300%22%20rx%3D%2217%22%20ry%3D%2222%22%20fill%3D%22%232A1812%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22190%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22296%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22146%22%20cy%3D%22348%22%20rx%3D%2226%22%20ry%3D%2215%22%20fill%3D%22%23F49A8B%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%22328%22%20cy%3D%22348%22%20rx%3D%2226%22%20ry%3D%2215%22%20fill%3D%22%23F49A8B%22%20opacity%3D%22.9%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M214%20340%20Q%20237%20366%20260%20340%22%20fill%3D%22none%22%20stroke%3D%22%232A1812%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%3C/g%3E%0A%20%20%3Cg%20class%3D%22bubble%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M372%2092%20h118%20a34%2034%200%200%201%2034%2034%20v34%20a34%2034%200%200%201%20-34%2034%20h-70%20l-30%2026%20l4%20-26%20h-22%20a34%2034%200%200%201%20-34%20-34%20v-34%20a34%2034%200%200%201%2034%20-34%20z%22%20fill%3D%22%23FBF6EE%22%20stroke%3D%22%235E1A14%22%20stroke-width%3D%229%22%20stroke-linejoin%3D%22round%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22398%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%235E1A14%22/%3E%3Ccircle%20cx%3D%22431%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%23A8322A%22/%3E%3Ccircle%20cx%3D%22464%22%20cy%3D%22143%22%20r%3D%2210%22%20fill%3D%22%235E1A14%22/%3E%0A%20%20%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#F6EFE6;--card:#fff;--t1:#2A1812;--t2:#5A463C;--t3:#9A8578;--t4:#C7B6A8;--line:#F1E6DA;--brand:#A8322A;--brand-bg:#FBEAE6;--deep:#5E1A14;--cream:#F5EEE3;--green:#1F9D55;--green-bg:#E8F6EE;--amber:#B7791F;--amber-bg:#FDF3E1}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{font-family:'Noto Sans KR',-apple-system,'Apple SD Gothic Neo',sans-serif;color:var(--t1);background:#E7DCCF;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:28px;letter-spacing:-.02em;-webkit-font-smoothing:antialiased}
+button{font:inherit;letter-spacing:inherit;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.cap{margin-top:18px;font-size:12px;color:#7A828C}
+
+/* 기기 틀 */
+.phone{width:393px;height:852px;border-radius:56px;background:#111;padding:12px;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;flex:none}
+.screen{position:relative;width:100%;height:100%;border-radius:45px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#000;z-index:30}
+.sb{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:4px 30px 0 40px;font-weight:600;font-size:16px;background:var(--deep);color:#fff}
+.sb svg{height:12px}
+.hbar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#111;z-index:30}
+@media (max-width:520px){
+  body{padding:0;background:var(--deep);display:block}
+  .screen{background:var(--bg)}
+  .cap{display:none}
+  .phone{width:100%;height:100dvh;border-radius:0;padding:0;box-shadow:none;background:var(--bg)}
+  .screen{border-radius:0}
+  .island,.hbar,.sb{display:none}
+  .nav{padding-top:calc(env(safe-area-inset-top,0px) + 10px)!important}
+}
+
+/* 상단 내비 */
+.nav{flex:none;display:flex;align-items:center;justify-content:space-between;padding:6px 20px 12px;background:var(--deep);color:var(--cream)}
+.band{height:96px;background:var(--deep);margin:0 -40px -96px;border-radius:0 0 50% 50% / 0 0 100% 100%;position:relative}
+.band::after{content:"";position:absolute;left:50%;bottom:-14px;width:30px;height:12px;border-radius:50%;background:#7BA84A;transform:translateX(18px) rotate(-18deg);opacity:0}
+.wm{font-size:22px;font-weight:800;letter-spacing:-.04em;display:flex;align-items:center;gap:9px}
+.wm .logo{width:42px;height:43px;flex:none;stroke:none!important}
+.wm i{width:10px;height:12px;border-radius:50%;background:#E0705F;display:inline-block;transform:translateY(1px);box-shadow:inset -2px -2px 0 rgba(0,0,0,.15)}
+.nav .r{display:flex;gap:16px}
+.nav .r button{position:relative;width:26px;height:26px;display:grid;place-items:center}
+.nav .r svg{width:24px;height:24px;stroke:var(--cream);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dot{position:absolute;top:1px;right:1px;width:8px;height:8px;border-radius:50%;background:#F2B880;border:2px solid var(--deep)}
+
+.scroll{flex:1;overflow-y:auto;padding:0 0 110px;scrollbar-width:none;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22393%22%20height%3D%22560%22%20viewBox%3D%220%200%20393%20560%22%3E%3Cg%20transform%3D%22translate%2830%20120%29%20rotate%28-18%29%22%3E%3Cellipse%20rx%3D%2234%22%20ry%3D%2242%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.09%22/%3E%3Cpath%20d%3D%22M0%20-42%20q4%20-15%2017%20-19%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%2219%22%20cy%3D%22-57%22%20rx%3D%2215%22%20ry%3D%227%22%20transform%3D%22rotate%28-20%2019%20-57%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28350%2060%29%20rotate%2820%29%22%3E%3Cellipse%20rx%3D%2222%22%20ry%3D%2228%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.08%22/%3E%3Cpath%20d%3D%22M0%20-28%20q4%20-10%2011%20-13%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%2212%22%20cy%3D%22-38%22%20rx%3D%2210%22%20ry%3D%224%22%20transform%3D%22rotate%28-20%2012%20-38%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28330%20300%29%20rotate%2815%29%22%3E%3Cellipse%20rx%3D%2240%22%20ry%3D%2250%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.07%22/%3E%3Cpath%20d%3D%22M0%20-50%20q4%20-18%2020%20-22%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%2222%22%20cy%3D%22-68%22%20rx%3D%2218%22%20ry%3D%228%22%20transform%3D%22rotate%28-20%2022%20-68%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2870%20420%29%20rotate%28-30%29%22%3E%3Cellipse%20rx%3D%2224%22%20ry%3D%2230%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.08%22/%3E%3Cpath%20d%3D%22M0%20-30%20q4%20-10%2012%20-14%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%2213%22%20cy%3D%22-40%22%20rx%3D%2211%22%20ry%3D%225%22%20transform%3D%22rotate%28-20%2013%20-40%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28230%20520%29%20rotate%288%29%22%3E%3Cellipse%20rx%3D%2230%22%20ry%3D%2238%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.07%22/%3E%3Cpath%20d%3D%22M0%20-38%20q4%20-13%2015%20-17%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%22-51%22%20rx%3D%2214%22%20ry%3D%226%22%20transform%3D%22rotate%28-20%2016%20-51%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28190%20250%29%20rotate%28-10%29%22%3E%3Cellipse%20rx%3D%2214%22%20ry%3D%2218%22%20fill%3D%22%23A8322A%22%20fill-opacity%3D%220.08%22/%3E%3Cpath%20d%3D%22M0%20-18%20q4%20-6%207%20-8%22%20stroke%3D%22%236B3E22%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%228%22%20cy%3D%22-24%22%20rx%3D%226%22%20ry%3D%223%22%20transform%3D%22rotate%28-20%208%20-24%29%22%20fill%3D%22%237BA84A%22%20fill-opacity%3D%22.16%22/%3E%3C/g%3E%3C/svg%3E");background-size:393px 560px;background-attachment:local;background-position:0 40px}
+.scroll::-webkit-scrollbar{display:none}
+.page{display:none}.page.on{display:block}
+.page{position:relative}
+.page .box{position:relative;z-index:1}
+
+
+
+.box{background:var(--card);border-radius:20px;margin:0 12px 12px;padding:20px;position:relative;box-shadow:0 1px 2px rgba(94,26,20,.05)}
+.page>.box:first-of-type{margin-top:4px}
+#p-chat>.box:first-of-type,#p-event>.box:first-of-type,#p-dash>.box:first-of-type,#p-my>.box:first-of-type{margin-top:4px}
+.bh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.bh h2{margin:0;font-size:19px;font-weight:700;display:flex;align-items:center;gap:8px}
+.bh h2::before{content:"";width:6px;height:16px;border-radius:3px;background:var(--brand)}
+.bh h2 em{font-style:normal;color:var(--brand);margin-left:4px}
+.bh button{font-size:14px;color:var(--t3);display:flex;align-items:center;gap:2px}
+.bh button svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* 요청 카드 */
+.req{border-top:4px solid var(--brand)}
+.req .bh h2{color:var(--deep)}
+.req .who{display:flex;gap:12px;align-items:center}
+.ava{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:16px;color:#fff;flex:none}
+.req .who b{font-size:16px;font-weight:700}
+.req .who span{display:block;font-size:13.5px;color:var(--t3);margin-top:1px}
+.req .time{margin-left:auto;align-self:flex-start;font-size:12.5px;color:var(--t4)}
+.req .msg{margin:14px 0 0;background:var(--brand-bg);border-radius:4px 16px 16px 16px;padding:12px 14px;font-size:15px;line-height:1.5;color:var(--t2)}
+.meta{margin:14px 0 0;display:grid;gap:8px}
+.meta div{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--t1)}
+.meta svg{width:18px;height:18px;stroke:var(--brand);fill:none;stroke-width:1.8;flex:none}
+.meta small{color:var(--t3);font-size:13px;margin-left:2px}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.b{height:52px;border-radius:14px;font-size:16px;font-weight:700;transition:transform .08s,background .15s}
+.b:active{transform:scale(.97)}
+.b.gray{background:var(--cream);color:var(--t2)}
+.b.main{background:var(--brand);color:#fff}
+.done{display:none;margin-top:16px;padding:14px 16px;border-radius:14px;font-size:15px;line-height:1.5}
+.done b{display:block;font-size:16px}
+.done .lnk{margin-top:8px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.done.ok{background:var(--green-bg);color:var(--green)}
+.done.no{background:var(--bg);color:var(--t2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{font-size:14px;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #E5E8EB;color:var(--t2)}
+.chips button.on{border-color:var(--brand);background:var(--brand-bg);color:var(--brand);font-weight:600}
+.req.s-ok .act,.req.s-no .act{display:none}
+.req.s-ok .done.ok,.req.s-no .done.no{display:block}
+
+.req .bh .time{font-size:12.5px;color:var(--t4)}
+.lead{margin:0;font-size:16px;line-height:1.5;color:var(--t2)}.lead b{color:var(--t1)}
+.rot{margin-top:16px;background:var(--brand-bg);border-radius:16px;padding:12px 14px}
+.rh{font-size:13px;font-weight:700;color:var(--brand);margin-bottom:4px}
+.rp{display:flex;align-items:center;gap:10px;padding:7px 0}
+.rp+.rp{border-top:1px solid rgba(168,50,42,.12)}
+.rp .n{width:18px;font-size:13px;font-weight:700;color:var(--brand);text-align:center}
+.ava.s{width:40px;height:40px;font-size:14px}
+.ava.pic{overflow:hidden;background:none;box-shadow:0 0 0 2px #fff}
+.ava.pic svg{width:100%;height:100%;display:block}
+.rp b{display:block;font-size:14.5px;font-weight:600}.rp span{font-size:12.5px;color:var(--t3)}
+/* 홈 상단 스와이프 */
+.swipe-h{display:flex;justify-content:space-between;align-items:center;margin:2px 22px 8px;font-size:12.5px;color:#EBCFC0;position:relative;z-index:1}
+.sdots{display:flex;gap:5px}
+.sdots i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.4);transition:width .25s,background .25s}
+.sdots i.on{width:16px;background:#fff}
+.swipe{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px 4px;scrollbar-width:none;position:relative;z-index:1;cursor:grab}
+.swipe::-webkit-scrollbar{display:none}
+.swipe.drag{cursor:grabbing;scroll-snap-type:none}
+.swipe .slide{flex:0 0 calc(100% - 30px);margin:0;scroll-snap-align:center;display:flex;flex-direction:column}
+.swipe .slide:not(.req){border-top:4px solid var(--brand)}
+.swipe .slide .bh h2{color:var(--deep)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}
+.pg{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.pg .ava{width:46px;height:46px}
+.pg b{font-size:13.5px;font-weight:700;margin-top:6px}
+.pg span:last-child{font-size:11px;color:var(--t3);line-height:1.3;margin-top:1px;word-break:keep-all}
+.swipe .req .meta{gap:6px;margin-top:12px}
+.swipe .req .act{margin-top:14px}
+.swipe .slide{padding:18px 18px 16px}
+.swipe .b{height:48px}
+.grow{flex:1}
+.b.wide{width:100%;margin-top:16px}
+.b.wide.on{background:var(--green-bg);color:var(--green)}
+.bar{height:8px;border-radius:4px;background:var(--brand-bg);margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:4px}
+.poster{position:relative;overflow:hidden}
+.poster small,.poster b{position:relative;z-index:1}
+.pdeco{position:absolute;right:0;top:0;height:100%;width:100%;z-index:0}
+.poster.p1{background:linear-gradient(135deg,#FFE7D2 0%,#F9C8A8 100%);color:#5E1A14}
+.poster.p1 small{opacity:1;color:#A8322A}
+.poster.p2{background:linear-gradient(135deg,#3B2219 0%,#5E1A14 60%,#7A241C 100%);color:#fff}
+.poster.p2 small{color:#F2B880;opacity:1}
+.poster{border-radius:14px;padding:16px;color:#fff;margin-bottom:2px}
+.poster small{font-size:12.5px;opacity:.85;font-weight:600}
+.poster b{display:block;font-size:20px;line-height:1.3;margin-top:6px}
+/* 마이: 참여 등급 */
+.lvtop{display:flex;justify-content:space-between;align-items:flex-end}
+.lvtop small{font-size:13px;color:var(--t3)}
+.lvtop b{display:block;font-size:40px;font-weight:800;color:var(--deep);line-height:1.1}
+.lvtop b em{font-style:normal;font-size:18px;margin-left:2px}
+.badge{background:var(--brand);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.lvbar{position:relative;height:10px;border-radius:5px;background:var(--brand-bg);margin:16px 6px 0}
+.lvbar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--brand)}
+.lvbar span{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand);transform:translate(-50%,-50%)}
+.lvlab{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:var(--t3);padding-left:4%}
+.lvnext{margin:14px 0 0;background:var(--brand-bg);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--t2);line-height:1.5}
+.lvnext b{color:var(--brand)}
+.perk{display:flex;gap:12px;align-items:center;padding:12px 0}
+.perk+.perk{border-top:1px solid var(--line)}
+.pk{width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--t3);font-size:13px;font-weight:700;display:grid;place-items:center;flex:none}
+.perk.done .pk{background:var(--brand);color:#fff}
+.perk .c{flex:1;min-width:0}
+.perk .c b{display:block;font-size:15.5px}
+.perk .c span{font-size:13px;color:var(--t3);line-height:1.4}
+/* 일정 목록 */
+.cell{display:flex;align-items:center;gap:14px;padding:12px 0}
+.cell+.cell{border-top:1px solid var(--line)}
+.cal{width:46px;text-align:center;flex:none}
+.cal small{display:block;font-size:12px;color:var(--t3)}
+.cal b{display:block;font-size:20px;font-weight:700;line-height:1.2;color:var(--deep)}
+.cell .c{flex:1;min-width:0}
+.cell .c b{display:block;font-size:15.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .c span{font-size:13.5px;color:var(--t3)}
+.pill{font-size:12.5px;font-weight:600;padding:5px 9px;border-radius:8px;white-space:nowrap}
+.pill.ok{background:var(--green-bg);color:var(--green)}
+.pill.wait{background:var(--amber-bg);color:var(--amber)}
+.pill.new{background:var(--brand-bg);color:var(--brand)}
+.pill.gray{background:var(--bg);color:var(--t3)}
+
+/* 행사 가로 카드 */
+.hs{display:flex;gap:10px;overflow-x:auto;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+.hs::-webkit-scrollbar{display:none}
+.evc{flex:none;width:168px}
+.evc .th{height:112px;border-radius:14px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.evc .th small{font-size:12px;font-weight:600;opacity:.85}
+.evc .th b{font-size:15px;font-weight:700;line-height:1.3}
+.evc .dt{margin-top:8px;font-size:13.5px;color:var(--t2)}
+.evc .ct{font-size:12.5px;color:var(--t3)}
+.evc .ap{margin-top:8px;width:100%;height:36px;border-radius:10px;background:var(--brand-bg);color:var(--brand)!important;font-size:14px;font-weight:600;color:var(--t1)}
+.evc .ap.on{background:var(--brand);color:#fff!important}
+
+/* DASH 목록 */
+.src{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--t3);margin:-6px 0 6px}
+.src i{width:18px;height:18px;border-radius:5px;background:#203A73;color:#fff;font-style:normal;font-size:7.5px;font-weight:800;display:grid;place-items:center}
+.ann{display:flex;gap:12px;padding:13px 0;align-items:flex-start}
+.ann+.ann{border-top:1px solid var(--line)}
+.ann .c{flex:1}
+.ann .top{display:flex;gap:6px;align-items:center;margin-bottom:4px}
+.dday{font-size:12px;font-weight:700;color:#F04452}
+.dday.soft{color:var(--t3)}
+.ann .top span{font-size:12.5px;color:var(--t3)}
+.ann b{display:block;font-size:15.5px;font-weight:600;line-height:1.4}
+.ann p{margin:2px 0 0;font-size:13.5px;color:var(--t3)}
+.bm{width:28px;height:28px;display:grid;place-items:center;flex:none}
+.bm svg{width:20px;height:20px;stroke:var(--t4);fill:none;stroke-width:1.8}
+.bm.on svg{stroke:var(--brand);fill:var(--brand)}
+
+/* 신청 화면 */
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--cream);border-radius:12px;padding:3px;margin-bottom:16px}
+.seg button{height:38px;border-radius:9px;font-size:14.5px;font-weight:600;color:var(--t3)}
+.seg button.on{background:var(--brand);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13.5px;color:var(--t3);margin-bottom:6px}
+.field input,.field select{width:100%;height:50px;border-radius:12px;border:1px solid #E5E8EB;padding:0 14px;font:inherit;font-size:16px;color:var(--t1);background:#fff;appearance:none}
+.field input:focus,.field select:focus{outline:none;border-color:var(--brand)}
+
+/* 탭바 */
+.tabs{position:absolute;left:0;right:0;bottom:0;height:84px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-top:1px solid #E5E8EB;display:grid;grid-template-columns:repeat(5,1fr);padding:7px 4px 28px;z-index:10}
+.tab{display:grid;justify-items:center;gap:3px;font-size:10.5px;font-weight:500;color:var(--t4)}
+.tab svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab.on{color:var(--brand)}
+.tab.on svg{fill:currentColor}
+.tab.on svg .nf{fill:none}
+@media (max-width:520px){.tabs{height:calc(58px + env(safe-area-inset-bottom,0px));padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}}
+
+
+/* 잠금화면 + 알림 */
+.lock{position:absolute;inset:0;z-index:25;color:#fff;display:flex;flex-direction:column;align-items:center;
+ background:radial-gradient(70% 45% at 15% 20%,#FFE3C2 0%,transparent 70%),radial-gradient(60% 45% at 95% 35%,#FFB3C1 0%,transparent 70%),radial-gradient(80% 50% at 30% 85%,#FF9C7A 0%,transparent 70%),radial-gradient(70% 50% at 90% 95%,#C9B6FF 0%,transparent 70%),linear-gradient(170deg,#FFD9B8 0%,#FFB8A3 45%,#F7A6B8 75%,#D9B8F2 100%);
+ transition:opacity .45s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.lock.gone{opacity:0;transform:scale(1.08);pointer-events:none}
+.lk-sb{align-self:stretch;height:52px;display:flex;justify-content:flex-end;align-items:center;padding:4px 30px 0}
+.lk-sb svg{height:12px}
+.lk-lockicon svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;opacity:.9;margin-top:6px}
+.lk-date{margin-top:6px;font-size:19px;font-weight:600;opacity:.95;text-shadow:0 1px 10px rgba(120,40,30,.25)}
+.lk-time{text-shadow:0 2px 18px rgba(120,40,30,.25);font-size:92px;font-weight:700;letter-spacing:-.02em;line-height:1;margin-top:2px;font-variant-numeric:tabular-nums}
+.noti{margin-top:auto;margin-bottom:14px;width:calc(100% - 24px);display:flex;gap:12px;align-items:flex-start;text-align:left;
+ background:rgba(255,247,240,.72);backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);
+ color:#1c1c1e;border-radius:22px;padding:13px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25);
+ opacity:0;transform:translateY(-30px) scale(.96);transition:transform .55s cubic-bezier(.2,1.3,.4,1),opacity .35s}
+.noti.show{opacity:1;transform:none}
+.noti:active{transform:scale(.98)}
+/*n*/
+.noti{flex-direction:column;gap:0!important;padding:0!important;overflow:hidden;border:2px solid #7A1F2B}
+.nrow{display:flex;gap:12px;align-items:flex-start;padding:13px 14px 12px}
+.nband{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;background:linear-gradient(180deg,#A3303F 0%,#7A1F2B 55%,#6A1824 100%);color:#fff;font-size:14.5px;font-weight:800;padding:10px 0;text-shadow:0 1px 0 rgba(0,0,0,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.nband::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.0) 20%,rgba(255,255,255,.65) 50%,rgba(255,255,255,0) 80%,transparent 100%);transform:skewX(-20deg);animation:shine 2.2s ease-in-out 1.4s infinite}
+@keyframes shine{0%{left:-60%}55%,100%{left:130%}}
+.nband svg{width:17px;height:17px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;animation:tap 1.3s ease-in-out infinite}
+@keyframes tap{50%{transform:translateY(2px) scale(.92)}}
+.noti.show{animation:ring 1.6s ease-out 1.2s infinite}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 rgba(163,48,63,.55),0 10px 30px rgba(0,0,0,.25)}60%{box-shadow:0 0 0 12px rgba(163,48,63,0),0 10px 30px rgba(0,0,0,.25)}}
+.nband i{font-style:normal;font-size:18px;line-height:1;margin-left:2px}
+.noti{margin-bottom:40px}
+.ni{width:40px;height:41px;flex:none}
+.ni svg{width:100%;height:100%;display:block}
+.nb{flex:1;min-width:0}
+.nh{display:flex;justify-content:space-between;align-items:baseline}
+.nh b{font-size:13px;font-weight:600;color:#3c3c43;letter-spacing:.01em}
+.nh em{font-style:normal;font-size:12.5px;color:#6b6b70}
+.nb strong{display:block;font-size:15px;font-weight:700;margin-top:1px}
+.nt{display:block;font-size:14px;color:#2c2c2e;line-height:1.35;margin-top:1px}
+.lk-hint{display:flex;align-items:center;gap:6px;background:#7A1F2B;color:#fff;font-size:14.5px;font-weight:700;padding:10px 18px;border-radius:999px;margin-bottom:22px;opacity:0;transform:translateY(6px);transition:opacity .4s .6s,transform .4s .6s;box-shadow:0 6px 18px rgba(122,31,43,.35)}
+.lk-hint svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:up 1.2s ease-in-out infinite}
+@keyframes up{50%{transform:translateY(-3px)}}
+.lk-hint.show{opacity:1;transform:none;animation:pulse 1.6s ease-in-out 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(122,31,43,.18),0 6px 18px rgba(122,31,43,.35)}}
+.lk-bottom{align-self:stretch;display:flex;justify-content:space-between;padding:0 46px 46px}
+.lk-bottom span{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.28);backdrop-filter:blur(10px);display:grid;place-items:center}
+.lk-bottom svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linejoin:round}
+.screen.opening .scroll,.screen.opening .nav{animation:appin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes appin{from{opacity:0;transform:scale(.94)}}
+@media (max-width:520px){.lk-sb{display:none}.lk-lockicon{margin-top:calc(env(safe-area-inset-top,0px) + 30px)}.lk-bottom{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 30px)}}
+
+
+/* 로딩 화면 */
+.splash{position:absolute;inset:0;z-index:24;background:var(--deep);display:none;flex-direction:column;align-items:center;justify-content:center;transition:opacity .4s ease}
+.splash.on{display:flex}
+.splash.out{opacity:0;pointer-events:none}
+.sp-mid{display:flex;flex-direction:column;align-items:center;margin-top:-40px}
+.sp-logo{width:132px;height:135px;animation:sp-pop .6s cubic-bezier(.2,1.4,.4,1) both, sp-bob 1.6s ease-in-out .6s infinite}
+.sp-name{margin-top:14px;font-size:34px;font-weight:800;letter-spacing:-.04em;color:var(--cream);animation:sp-up .5s .15s ease-out both}
+.sp-dots{display:flex;gap:7px;margin-top:22px}
+.sp-dots i{width:8px;height:8px;border-radius:50%;background:var(--cream);opacity:.3;animation:sp-dot 1s infinite}
+.sp-dots i:nth-child(2){animation-delay:.15s}.sp-dots i:nth-child(3){animation-delay:.3s}
+.sp-foot{margin-bottom:18px;font-size:15px;font-weight:600;color:#E3C9BC;letter-spacing:-.01em;animation:sp-up .5s .05s ease-out both}
+@keyframes sp-pop{from{transform:scale(.4);opacity:0}}
+@keyframes sp-bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+@keyframes sp-up{from{opacity:0;transform:translateY(8px)}}
+@keyframes sp-dot{40%{opacity:1;transform:translateY(-3px)}}
+
+.toast{position:absolute;left:16px;right:16px;bottom:96px;background:rgba(94,26,20,.96);color:#fff;font-size:14.5px;font-weight:500;padding:14px 16px;border-radius:14px;opacity:0;transform:translateY(10px);transition:.25s;z-index:40;pointer-events:none}
+.toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="phone">
+ <div class="screen">
+  <div class="island"></div>
+  <div class="splash" id="splash">
+    <div class="sp-mid">
+      <div class="sp-foot">임당유니콘파크 · 대추챗</div>
+      <svg class="sp-logo" viewBox="60 44 500 486" aria-hidden="true">
+
+<g transform="translate(70 70) scale(.92)">
+  <g class="mascot">
+    <path d="M232 128 C 236 92, 252 70, 278 58" fill="none" stroke="#6B3E22" stroke-width="16" stroke-linecap="round"/>
+    <path d="M262 74 C 300 34, 360 40, 382 70 C 344 98, 292 100, 262 74 Z" fill="#7BA84A"/>
+    <path d="M272 74 C 310 66, 340 66, 370 70" fill="none" stroke="#5E8A33" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="236" cy="300" rx="158" ry="182" fill="#A8322A"/>
+    <path d="M330 170 C 400 240, 400 380, 320 450 C 380 360, 380 260, 330 170 Z" fill="#5E1A14" opacity=".35"/>
+    <ellipse cx="168" cy="196" rx="34" ry="52" transform="rotate(28 168 196)" fill="#fff" opacity=".35"/>
+    <ellipse cx="184" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <ellipse cx="290" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <circle cx="190" cy="292" r="6" fill="#fff"/><circle cx="296" cy="292" r="6" fill="#fff"/>
+    <ellipse cx="146" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <ellipse cx="328" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <path d="M214 340 Q 237 366 260 340" fill="none" stroke="#2A1812" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g class="bubble">
+    <path d="M372 92 h118 a34 34 0 0 1 34 34 v34 a34 34 0 0 1 -34 34 h-70 l-30 26 l4 -26 h-22 a34 34 0 0 1 -34 -34 v-34 a34 34 0 0 1 34 -34 z" fill="#FBF6EE" stroke="#5E1A14" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="398" cy="143" r="10" fill="#5E1A14"/><circle cx="431" cy="143" r="10" fill="#A8322A"/><circle cx="464" cy="143" r="10" fill="#5E1A14"/>
+  </g></g></svg>
+      <div class="sp-name">대추챗</div>
+      <div class="sp-dots"><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="lock" id="lock">
+    <div class="lk-sb"><span></span><svg viewBox="0 0 68 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.6c2.2 0 4.2.9 5.7 2.3l1.1-1.2A9.8 9.8 0 0 0 31 1a9.8 9.8 0 0 0-6.8 2.7l1.1 1.2A8.1 8.1 0 0 1 31 2.6zm0 3.4c1.2 0 2.3.5 3.2 1.2l1.1-1.2A6.3 6.3 0 0 0 31 4.4a6.3 6.3 0 0 0-4.3 1.6l1.1 1.2c.9-.7 2-1.2 3.2-1.2zm0 3.6 2-2.1a3 3 0 0 0-4 0z"/><rect x="42.5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="44" y="2" width="16" height="8" rx="2"/><rect x="66" y="4" width="1.6" height="4" rx=".8" opacity=".5"/></svg></div>
+    <div class="lk-lockicon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+    <div class="lk-date" id="lkDate"></div>
+    <div class="lk-time" id="lkTime"></div>
+    <button class="noti" id="noti" onclick="openApp()" aria-label="대추챗 알림 열기"><span class="nrow">
+      <span class="ni"><svg viewBox="60 44 500 486">
+
+<g transform="translate(70 70) scale(.92)">
+  <g class="mascot">
+    <path d="M232 128 C 236 92, 252 70, 278 58" fill="none" stroke="#6B3E22" stroke-width="16" stroke-linecap="round"/>
+    <path d="M262 74 C 300 34, 360 40, 382 70 C 344 98, 292 100, 262 74 Z" fill="#7BA84A"/>
+    <path d="M272 74 C 310 66, 340 66, 370 70" fill="none" stroke="#5E8A33" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="236" cy="300" rx="158" ry="182" fill="#A8322A"/>
+    <path d="M330 170 C 400 240, 400 380, 320 450 C 380 360, 380 260, 330 170 Z" fill="#5E1A14" opacity=".35"/>
+    <ellipse cx="168" cy="196" rx="34" ry="52" transform="rotate(28 168 196)" fill="#fff" opacity=".35"/>
+    <ellipse cx="184" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <ellipse cx="290" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <circle cx="190" cy="292" r="6" fill="#fff"/><circle cx="296" cy="292" r="6" fill="#fff"/>
+    <ellipse cx="146" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <ellipse cx="328" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <path d="M214 340 Q 237 366 260 340" fill="none" stroke="#2A1812" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g class="bubble">
+    <path d="M372 92 h118 a34 34 0 0 1 34 34 v34 a34 34 0 0 1 -34 34 h-70 l-30 26 l4 -26 h-22 a34 34 0 0 1 -34 -34 v-34 a34 34 0 0 1 34 -34 z" fill="#FBF6EE" stroke="#5E1A14" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="398" cy="143" r="10" fill="#5E1A14"/><circle cx="431" cy="143" r="10" fill="#A8322A"/><circle cx="464" cy="143" r="10" fill="#5E1A14"/>
+  </g></g></svg></span>
+      <span class="nb"><span class="nh"><b>대추챗</b><em>지금</em></span>
+        <strong>3월 대추챗 개최가 확정됐어요</strong>
+        <span class="nt">3월 17일 (수) 오후 3시 · 임당유니콘파크 · 창업자 4명과 10분씩 로테이션</span></span>
+    </span><span class="nband"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-.5V4.5a1.5 1.5 0 0 1 3 0V10m0-.5V6a1.5 1.5 0 0 1 3 0v7a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L3.6 15a1.6 1.6 0 0 1 2.4-2.1L9 15.5"/></svg>클릭해서 대추챗 열기<i>›</i></span></button>
+    <div class="lk-bottom"><span><svg viewBox="0 0 24 24"><path d="M9 3h6l-1 7h3l-7 11 1-8H7z"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/></svg></span></div>
+  </div>
+
+  <div class="sb"><span id="sbTime">9:41</span><svg viewBox="0 0 68 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M31 2.6c2.2 0 4.2.9 5.7 2.3l1.1-1.2A9.8 9.8 0 0 0 31 1a9.8 9.8 0 0 0-6.8 2.7l1.1 1.2A8.1 8.1 0 0 1 31 2.6zm0 3.4c1.2 0 2.3.5 3.2 1.2l1.1-1.2A6.3 6.3 0 0 0 31 4.4a6.3 6.3 0 0 0-4.3 1.6l1.1 1.2c.9-.7 2-1.2 3.2-1.2zm0 3.6 2-2.1a3 3 0 0 0-4 0z"/><rect x="42.5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="44" y="2" width="16" height="8" rx="2"/><rect x="66" y="4" width="1.6" height="4" rx=".8" opacity=".4"/></svg></div>
+
+  <div class="nav">
+    <div class="wm"><svg class="logo" viewBox="60 44 500 486" aria-hidden="true">
+
+<g transform="translate(70 70) scale(.92)">
+  <g class="mascot">
+    <path d="M232 128 C 236 92, 252 70, 278 58" fill="none" stroke="#6B3E22" stroke-width="16" stroke-linecap="round"/>
+    <path d="M262 74 C 300 34, 360 40, 382 70 C 344 98, 292 100, 262 74 Z" fill="#7BA84A"/>
+    <path d="M272 74 C 310 66, 340 66, 370 70" fill="none" stroke="#5E8A33" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="236" cy="300" rx="158" ry="182" fill="#A8322A"/>
+    <path d="M330 170 C 400 240, 400 380, 320 450 C 380 360, 380 260, 330 170 Z" fill="#5E1A14" opacity=".35"/>
+    <ellipse cx="168" cy="196" rx="34" ry="52" transform="rotate(28 168 196)" fill="#fff" opacity=".35"/>
+    <ellipse cx="184" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <ellipse cx="290" cy="300" rx="17" ry="22" fill="#2A1812"/>
+    <circle cx="190" cy="292" r="6" fill="#fff"/><circle cx="296" cy="292" r="6" fill="#fff"/>
+    <ellipse cx="146" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <ellipse cx="328" cy="348" rx="26" ry="15" fill="#F49A8B" opacity=".9"/>
+    <path d="M214 340 Q 237 366 260 340" fill="none" stroke="#2A1812" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g class="bubble">
+    <path d="M372 92 h118 a34 34 0 0 1 34 34 v34 a34 34 0 0 1 -34 34 h-70 l-30 26 l4 -26 h-22 a34 34 0 0 1 -34 -34 v-34 a34 34 0 0 1 34 -34 z" fill="#FBF6EE" stroke="#5E1A14" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="398" cy="143" r="10" fill="#5E1A14"/><circle cx="431" cy="143" r="10" fill="#A8322A"/><circle cx="464" cy="143" r="10" fill="#5E1A14"/>
+  </g></g></svg>대추챗</div>
+    <div class="r">
+      <button aria-label="검색"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button aria-label="알림" onclick="toast('3월 대추챗 개최가 확정됐어요')"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 8-2.5 8h17S18 15 18 9M10 20.5a2.2 2.2 0 0 0 4 0"/></svg><span class="dot"></span></button>
+    </div>
+  </div>
+
+  <div class="scroll" id="scroll">
+   <div class="band"></div>
+
+   <!-- 홈 -->
+   <div class="page on" id="p-home">
+
+    <div class="swipe-h"><span>옆으로 넘겨서 다른 일정도 보세요</span><span class="sdots" id="sdots"><i class="on"></i><i></i><i></i><i></i></span></div>
+    <div class="swipe" id="swipe">
+    <section class="box req slide" id="req">
+      <div class="bh"><h2>대추챗 개최 확정<em>NEW</em></h2><span class="time">방금</span></div>
+      <p class="lead">창업자 <b>4명</b>을 10분씩 돌아가며 만나요.</p>
+      <div class="meta">
+        <div><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>3월 17일 (수) 15:00–15:45<small>10분×4</small></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>임당유니콘파크 1층 라운지</div>
+        <div><svg viewBox="0 0 24 24"><path d="M5 9h12v4a6 6 0 0 1-12 0z"/><path d="M17 10c2.6 0 2.6 4-.4 4"/></svg>대추라떼 1잔<small>무료 제공</small></div>
+      </div>
+      <div class="rot"><div class="rh">이번에 만날 사람</div><div class="pgrid"><div class="pg"><span class="ava pic"><svg viewBox="0 0 200 200">
+<defs>
+ <radialGradient id="bga" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#E9E2D6"/><stop offset="1" stop-color="#B9AE9E"/></radialGradient>
+ <radialGradient id="ska" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#F1CFB4"/><stop offset="1" stop-color="#D9A98A"/></radialGradient>
+ <linearGradient id="hra" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A3F38"/><stop offset=".55" stop-color="#1E1A18"/></linearGradient>
+ <linearGradient id="cla" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4466"/><stop offset="1" stop-color="#1F2E47"/></linearGradient>
+ <filter id="bla"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="200" height="200" fill="url(#bga)"/>
+<g filter="url(#bla)" opacity=".45"><circle cx="30" cy="40" r="16" fill="#fff"/><circle cx="170" cy="60" r="12" fill="#fff"/><circle cx="160" cy="20" r="8" fill="#fff"/></g>
+<path d="M30 200c4-34 30-52 70-52s66 18 70 52z" fill="url(#cla)"/>
+<path d="M84 140h32v18c-4 8-28 8-32 0z" fill="#D9A98A"/>
+<path d="M86 148c4 10 24 10 28 0l6 6c-6 12-34 12-40 0z" fill="#000" opacity=".08"/>
+<ellipse cx="62" cy="104" rx="7" ry="11" fill="#D9A98A"/><ellipse cx="138" cy="104" rx="7" ry="11" fill="#D9A98A"/>
+<path d="M64 94c0-30 16-46 36-46s36 16 36 46c0 30-16 52-36 52s-36-22-36-52z" fill="url(#ska)"/>
+<path d="M61 96C56 60 74 40 100 40s44 20 39 56c-3-14-9-22-18-27-10 6-26 8-42 5-8 5-14 13-18 22z" fill="url(#hra)"/>
+<path d="M74 89q9-5 18-1M108 88q9-4 18 1" stroke="#1E1A18" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="83" cy="101" rx="5.2" ry="3.6" fill="#fff"/><ellipse cx="117" cy="101" rx="5.2" ry="3.6" fill="#fff"/>
+<circle cx="83.5" cy="101" r="3" fill="#3a2a20"/><circle cx="117.5" cy="101" r="3" fill="#3a2a20"/>
+<circle cx="84.5" cy="100" r=".9" fill="#fff"/><circle cx="118.5" cy="100" r=".9" fill="#fff"/>
+<path d="M78 97.5q5-3 10 0M112 97.5q5-3 10 0" stroke="#2a1e18" stroke-width="1.6" fill="none"/>
+<path d="M100 104q-3 10-5 13q5 2 10 0" stroke="#D9A98A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M90 126q10 6 20 0q-10 3-20 0z" fill="#B9655E"/><path d="M90 126q10 2 20 0" stroke="#8a4a44" stroke-width="1" fill="none"/>
+<ellipse cx="76" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/><ellipse cx="124" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/>
+<g fill="none" stroke="#2b2b2b" stroke-width="3"><rect x="70" y="92" width="24" height="18" rx="7"/><rect x="106" y="92" width="24" height="18" rx="7"/><path d="M94 99h12M70 98l-8-3M130 98l8-3"/></g>
+</svg></span><b>김도윤</b><span>콩밭랩 대표</span></div><div class="pg"><span class="ava pic"><svg viewBox="0 0 200 200">
+<defs>
+ <radialGradient id="bgb" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#F3E6DA"/><stop offset="1" stop-color="#D2B9A6"/></radialGradient>
+ <radialGradient id="skb" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#F6D8C4"/><stop offset="1" stop-color="#E1B29A"/></radialGradient>
+ <linearGradient id="hrb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A4E35"/><stop offset=".55" stop-color="#3B2418"/></linearGradient>
+ <linearGradient id="clb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFE6D8"/><stop offset="1" stop-color="#CFC2B0"/></linearGradient>
+ <filter id="blb"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="200" height="200" fill="url(#bgb)"/>
+<g filter="url(#blb)" opacity=".45"><circle cx="30" cy="40" r="16" fill="#fff"/><circle cx="170" cy="60" r="12" fill="#fff"/><circle cx="160" cy="20" r="8" fill="#fff"/></g>
+<path d="M30 200c4-34 30-52 70-52s66 18 70 52z" fill="url(#clb)"/>
+<path d="M84 140h32v18c-4 8-28 8-32 0z" fill="#E1B29A"/>
+<path d="M86 148c4 10 24 10 28 0l6 6c-6 12-34 12-40 0z" fill="#000" opacity=".08"/>
+<ellipse cx="62" cy="104" rx="7" ry="11" fill="#E1B29A"/><ellipse cx="138" cy="104" rx="7" ry="11" fill="#E1B29A"/>
+<path d="M64 94c0-30 16-46 36-46s36 16 36 46c0 30-16 52-36 52s-36-22-36-52z" fill="url(#skb)"/>
+<path d="M56 100C52 60 72 38 100 38s48 22 44 62c-1 26 4 46 10 62h-24c-4-22-4-42-2-60-4-16-12-26-28-32-16 6-24 16-28 32 2 18 2 38-2 60H46c6-16 11-36 10-62z" fill="url(#hrb)"/>
+<path d="M74 89q9-5 18-1M108 88q9-4 18 1" stroke="#3B2418" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="83" cy="101" rx="5.2" ry="3.6" fill="#fff"/><ellipse cx="117" cy="101" rx="5.2" ry="3.6" fill="#fff"/>
+<circle cx="83.5" cy="101" r="3" fill="#3a2a20"/><circle cx="117.5" cy="101" r="3" fill="#3a2a20"/>
+<circle cx="84.5" cy="100" r=".9" fill="#fff"/><circle cx="118.5" cy="100" r=".9" fill="#fff"/>
+<path d="M78 97.5q5-3 10 0M112 97.5q5-3 10 0" stroke="#2a1e18" stroke-width="1.6" fill="none"/>
+<path d="M100 104q-3 10-5 13q5 2 10 0" stroke="#E1B29A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M90 126q10 6 20 0q-10 3-20 0z" fill="#D0706C"/><path d="M90 126q10 2 20 0" stroke="#8a4a44" stroke-width="1" fill="none"/>
+<ellipse cx="76" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/><ellipse cx="124" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/>
+
+</svg></span><b>박서연</b><span>영남대 · 마케터</span></div><div class="pg"><span class="ava pic"><svg viewBox="0 0 200 200">
+<defs>
+ <radialGradient id="bgc" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#DDE6EA"/><stop offset="1" stop-color="#A9B7BF"/></radialGradient>
+ <radialGradient id="skc" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#E8BE9C"/><stop offset="1" stop-color="#C9926F"/></radialGradient>
+ <linearGradient id="hrc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E3631"/><stop offset=".55" stop-color="#151312"/></linearGradient>
+ <linearGradient id="clc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C9096"/><stop offset="1" stop-color="#5F6369"/></linearGradient>
+ <filter id="blc"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="200" height="200" fill="url(#bgc)"/>
+<g filter="url(#blc)" opacity=".45"><circle cx="30" cy="40" r="16" fill="#fff"/><circle cx="170" cy="60" r="12" fill="#fff"/><circle cx="160" cy="20" r="8" fill="#fff"/></g>
+<path d="M30 200c4-34 30-52 70-52s66 18 70 52z" fill="url(#clc)"/>
+<path d="M84 140h32v18c-4 8-28 8-32 0z" fill="#C9926F"/>
+<path d="M86 148c4 10 24 10 28 0l6 6c-6 12-34 12-40 0z" fill="#000" opacity=".08"/>
+<ellipse cx="62" cy="104" rx="7" ry="11" fill="#C9926F"/><ellipse cx="138" cy="104" rx="7" ry="11" fill="#C9926F"/>
+<path d="M64 94c0-30 16-46 36-46s36 16 36 46c0 30-16 52-36 52s-36-22-36-52z" fill="url(#skc)"/>
+<path d="M62 98C56 58 74 38 101 38s45 18 39 58c-2-12-7-20-14-25-9 7-24 8-40 2-10 6-19 14-24 25z" fill="url(#hrc)"/>
+<path d="M74 89q9-5 18-1M108 88q9-4 18 1" stroke="#151312" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="83" cy="101" rx="5.2" ry="3.6" fill="#fff"/><ellipse cx="117" cy="101" rx="5.2" ry="3.6" fill="#fff"/>
+<circle cx="83.5" cy="101" r="3" fill="#3a2a20"/><circle cx="117.5" cy="101" r="3" fill="#3a2a20"/>
+<circle cx="84.5" cy="100" r=".9" fill="#fff"/><circle cx="118.5" cy="100" r=".9" fill="#fff"/>
+<path d="M78 97.5q5-3 10 0M112 97.5q5-3 10 0" stroke="#2a1e18" stroke-width="1.6" fill="none"/>
+<path d="M100 104q-3 10-5 13q5 2 10 0" stroke="#C9926F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M90 126q10 6 20 0q-10 3-20 0z" fill="#B0605A"/><path d="M90 126q10 2 20 0" stroke="#8a4a44" stroke-width="1" fill="none"/>
+<ellipse cx="76" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/><ellipse cx="124" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/>
+
+</svg></span><b>이준호</b><span>경일대 창업동아리</span></div><div class="pg"><span class="ava pic"><svg viewBox="0 0 200 200">
+<defs>
+ <radialGradient id="bgd" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#EFE3E6"/><stop offset="1" stop-color="#C7AEB6"/></radialGradient>
+ <radialGradient id="skd" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#F4D4BF"/><stop offset="1" stop-color="#DDAC92"/></radialGradient>
+ <linearGradient id="hrd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A5A3E"/><stop offset=".55" stop-color="#4A2C1E"/></linearGradient>
+ <linearGradient id="cld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8A27A"/><stop offset="1" stop-color="#9C7A56"/></linearGradient>
+ <filter id="bld"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="200" height="200" fill="url(#bgd)"/>
+<g filter="url(#bld)" opacity=".45"><circle cx="30" cy="40" r="16" fill="#fff"/><circle cx="170" cy="60" r="12" fill="#fff"/><circle cx="160" cy="20" r="8" fill="#fff"/></g>
+<path d="M30 200c4-34 30-52 70-52s66 18 70 52z" fill="url(#cld)"/>
+<path d="M84 140h32v18c-4 8-28 8-32 0z" fill="#DDAC92"/>
+<path d="M86 148c4 10 24 10 28 0l6 6c-6 12-34 12-40 0z" fill="#000" opacity=".08"/>
+<ellipse cx="62" cy="104" rx="7" ry="11" fill="#DDAC92"/><ellipse cx="138" cy="104" rx="7" ry="11" fill="#DDAC92"/>
+<path d="M64 94c0-30 16-46 36-46s36 16 36 46c0 30-16 52-36 52s-36-22-36-52z" fill="url(#skd)"/>
+<path d="M55 104C50 62 70 38 100 38s50 24 45 66c-1 10 1 18 5 26-9 4-18 2-24-4 2-16 0-30-6-42-12-8-30-10-46-4-6 12-8 26-6 42-6 6-15 8-24 4 4-8 6-16 6-22z" fill="url(#hrd)"/>
+<path d="M74 89q9-5 18-1M108 88q9-4 18 1" stroke="#4A2C1E" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="83" cy="101" rx="5.2" ry="3.6" fill="#fff"/><ellipse cx="117" cy="101" rx="5.2" ry="3.6" fill="#fff"/>
+<circle cx="83.5" cy="101" r="3" fill="#3a2a20"/><circle cx="117.5" cy="101" r="3" fill="#3a2a20"/>
+<circle cx="84.5" cy="100" r=".9" fill="#fff"/><circle cx="118.5" cy="100" r=".9" fill="#fff"/>
+<path d="M78 97.5q5-3 10 0M112 97.5q5-3 10 0" stroke="#2a1e18" stroke-width="1.6" fill="none"/>
+<path d="M100 104q-3 10-5 13q5 2 10 0" stroke="#DDAC92" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M90 126q10 6 20 0q-10 3-20 0z" fill="#C9655F"/><path d="M90 126q10 2 20 0" stroke="#8a4a44" stroke-width="1" fill="none"/>
+<ellipse cx="76" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/><ellipse cx="124" cy="117" rx="7" ry="4" fill="#F09A8A" opacity=".18"/>
+
+</svg></span><b>최민지</b><span>식품 스타트업</span></div></div></div>
+      <div class="act">
+        <button class="b gray" onclick="decide('no')">불참</button>
+        <button class="b main" onclick="decide('ok')">참여하기</button>
+      </div>
+      <div class="done ok"><b>참여가 확정됐어요</b>끝나고 더 이야기하고 싶은 사람을 고르면, 서로 고른 사람과 1:1 대추챗이 잡혀요.<div><button class="lnk" onclick="decide('')">일정 변경하기</button></div></div>
+      <div class="done no"><b>이번엔 쉬어 갈게요</b>이유를 알려 주시면 다음 매칭에 반영할게요.
+        <div class="chips" id="why"><button>시간이 안 맞아요</button><button>다른 분야 창업자가 좋아요</button><button>기타</button></div>
+        <div><button class="lnk" onclick="decide('')">되돌리기</button></div></div>
+    </section>
+    <section class="box slide s4">
+      <div class="bh"><h2>대회 ① 예선</h2></div>
+      <div class="poster p1"><small>경산 대추 디저트 대회</small><b>예선 심사 &amp;<br>시식회</b><svg class="pdeco" viewBox="0 0 300 120" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g transform="translate(232 70)"><path d="M-30 6 h60 l-8 36 h-44z" fill="#fff" opacity=".9"/><path d="M-30 6 h60" stroke="#E9B48F" stroke-width="3"/><path d="M-26 18 h52M-24 30 h48" stroke="#F3D3BC" stroke-width="2"/><path d="M-34 6 c0-22 16-34 34-34 s34 12 34 34 z" fill="#FFF3E6"/><path d="M-34 6 c6-8 14 -2 20-8 s14 6 22-2 s16 4 26 2" fill="none" stroke="#F0C6A5" stroke-width="3"/><ellipse cx="0" cy="-30" rx="8" ry="10" fill="#A8322A"/><path d="M0 -40 q2 -6 8 -8" stroke="#6B3E22" stroke-width="2.4" fill="none"/></g><g transform="translate(170 34) rotate(-20)"><ellipse rx="9" ry="11" fill="#A8322A"/><ellipse cx="-3.1" cy="-3.8" rx="3.1" ry="3.3" fill="#fff" opacity=".35"/><path d="M0 -11 q2 -6 8 -9" stroke="#6B3E22" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="9" cy="-19" rx="7" ry="3" fill="#7BA84A" transform="rotate(-20 9 -19)"/></g><g transform="translate(285 22) rotate(18)"><ellipse rx="7" ry="9" fill="#A8322A"/><ellipse cx="-2.4" cy="-3.1" rx="2.4" ry="2.7" fill="#fff" opacity=".35"/><path d="M0 -9 q2 -6 8 -9" stroke="#6B3E22" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="9" cy="-17" rx="7" ry="3" fill="#7BA84A" transform="rotate(-20 9 -17)"/></g><g transform="translate(190 100) rotate(25)"><ellipse rx="6" ry="8" fill="#A8322A"/><ellipse cx="-2.1" cy="-2.8" rx="2.1" ry="2.4" fill="#fff" opacity=".35"/><path d="M0 -8 q2 -6 8 -9" stroke="#6B3E22" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="9" cy="-16" rx="7" ry="3" fill="#7BA84A" transform="rotate(-20 9 -16)"/></g></svg></div>
+      <div class="meta">
+        <div><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>4월 2일 (금) 13:00</div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>임당유니콘파크 1층 다목적홀</div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>카페 · 일반인 · 대학 식품 전공생</div>
+      </div>
+      <div class="grow"></div>
+      <button class="b main wide" data-tg="관람 신청 완료|시식 관람 신청">시식 관람 신청</button>
+    </section>
+    <section class="box slide s5">
+      <div class="bh"><h2>대회 ② 모집 중</h2></div>
+      <div class="poster p2"><small>경산판 창업 아이디어 공모</small><b>‘경산에 창업’<br>도전자 모집</b><svg class="pdeco" viewBox="0 0 300 120" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g transform="translate(236 58)" fill="none" stroke="#F2B880" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".95"><path d="M-14 6a20 20 0 1 1 28 0c-4 4-6 8-6 13h-16c0-5-2-9-6-13z" fill="#F2B880" fill-opacity=".18"/><path d="M-7 25h14M-5 31h10"/><path d="M0 -34v-8M26 -22l6-6M-26 -22l-6-6M34 0h8M-34 0h-8"/></g><g transform="translate(176 92) rotate(-8)"><rect x="-26" y="-12" width="52" height="24" rx="12" fill="#F2B880"/><text x="0" y="5" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5E1A14" font-family="Noto Sans KR,sans-serif">100만 원</text></g><circle cx="290" cy="110" r="40" fill="#fff" opacity=".06"/><circle cx="160" cy="10" r="26" fill="#fff" opacity=".06"/></svg></div>
+      <div class="meta">
+        <div><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>접수 4월 1일 – 4월 30일</div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M7.5 9l1.8 6 2.7-6 2.7 6 1.8-6M7 11.5h10"/></svg>선발 팀 활동비 100만 원</div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>경산에서 수익을 내고 결과 발표</div>
+      </div>
+      <div class="grow"></div>
+      <button class="b main wide" data-tg="알림 신청 완료|공모 알림 받기">공모 알림 받기</button>
+    </section>
+    <section class="box slide s3">
+      <div class="bh"><h2>임당유니콘파크 특강</h2></div>
+      <div class="poster" style="background:#A8322A"><small>특강 · 선배 창업가</small><b>지원사업 사업계획서,<br>이렇게 씁니다</b></div>
+      <div class="meta">
+        <div><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>3월 19일 (금) 19:00–20:30</div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>임당유니콘파크 4층 세미나실</div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>82명 신청 · 정원 100명</div>
+      </div>
+      <div class="grow"></div>
+      <button class="b main wide" data-tg="신청 완료|특강 신청하기">특강 신청하기</button>
+    </section>
+    </div>
+
+    <section class="box">
+      <div class="bh"><h2>내 대추챗</h2><button onclick="go('chat')">전체보기<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      <div class="cell"><div class="cal"><small>3월</small><b>17</b></div><div class="c"><b>로테이션 대추챗 · 4명</b><span>수 오후 3:00 · 10분 × 4라운드</span></div><span class="pill new" data-sync>응답 필요</span></div>
+      <div class="cell"><div class="cal"><small>3월</small><b>24</b></div><div class="c"><b>1:1 · 박서연 (로테이션에서 매칭)</b><span>수 오후 4:00 · 30분</span></div><span class="pill ok">확정</span></div>
+      <div class="cell"><div class="cal"><small>3월</small><b>31</b></div><div class="c"><b>로테이션 대추챗 · 4월</b><span>수 오후 2:00 · 매칭 중</span></div><span class="pill wait">매칭 중</span></div>
+    </section>
+
+    <section class="box">
+      <div class="bh"><h2>임당유니콘파크</h2><button onclick="go('event')">전체보기<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      <div class="hs" id="evRow"></div>
+    </section>
+
+    <section class="box">
+      <div class="bh"><h2>DASH 창업정보</h2><button onclick="go('dash')">전체보기<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      <div class="src"><i>DASH</i>대구스케일업허브 공고</div>
+      <div id="dashHome"></div>
+    </section>
+   </div>
+
+   <!-- 일정/신청 -->
+   <div class="page" id="p-chat">
+    <section class="box">
+      <div class="bh"><h2>대추챗 데이 신청</h2></div>
+      <p class="lead" style="font-size:14px;margin:-6px 0 14px">10분씩 돌아가며 3~4명을 만나요. 서로 원하면 1:1로 이어져요.</p>
+      <div class="field" style="margin-bottom:6px"><label>내 창업 단계</label></div>
+      <div class="seg" id="seg"><button class="on">아이디어 단계</button><button>준비 중</button><button>창업 1년 차</button></div>
+      <div class="field"><label>이야기하고 싶은 주제</label><input placeholder="예) 대추 가공품 아이템, 사업계획서 쓰는 법"></div>
+      <div class="field"><label>가능한 요일</label><select><option>수요일 오후</option><option>목요일 오후</option><option>금요일 오전</option></select></div>
+      <button class="b main" style="width:100%" onclick="toast('신청했어요. 매칭되면 알려 드릴게요')">신청하기</button>
+    </section>
+    <section class="box">
+      <div class="bh"><h2>지난 대추챗</h2></div>
+      <div class="cell"><div class="cal"><small>2월</small><b>26</b></div><div class="c"><b>1:1 · 이준호 (경일대 창업동아리)</b><span>후기 작성 완료</span></div><span class="pill gray">완료</span></div>
+      <div class="cell"><div class="cal"><small>2월</small><b>19</b></div><div class="c"><b>1:1 · 최민지 (식품 스타트업)</b><span>후기를 남겨 주세요</span></div><span class="pill new">후기 쓰기</span></div>
+    </section>
+   </div>
+
+   <!-- 행사 -->
+   <div class="page" id="p-event"><section class="box"><div class="bh"><h2>임당유니콘파크 행사</h2></div><div id="evList"></div></section></div>
+
+   <!-- DASH -->
+   <div class="page" id="p-dash"><section class="box"><div class="bh"><h2>DASH 창업정보</h2></div><div class="src"><i>DASH</i>대구스케일업허브 · 대구창조경제혁신센터</div><div id="dashAll"></div></section></div>
+
+   <!-- 마이 -->
+   <div class="page" id="p-my"><section class="box">
+     <div class="who" style="display:flex;gap:12px;align-items:center"><span class="ava" style="background:#A8322A;width:52px;height:52px">나</span><div><b style="font-size:18px">[이름]</b><div style="font-size:13.5px;color:var(--t3)">[대학] · [학과] · 예비창업자</div></div></div>
+   </section>
+   <section class="box lv">
+     <div class="bh"><h2>나의 대추챗</h2></div>
+     <div class="lvtop">
+       <div><small>지금까지 참여</small><b>5<em>회</em></b></div>
+       <div class="badge">익은 대추</div>
+     </div>
+     <div class="lvbar"><i style="width:50%"></i><span style="left:10%"></span><span style="left:50%"></span><span style="left:100%"></span></div>
+     <div class="lvlab"><span>1회</span><span>5회</span><span>10회</span></div>
+     <p class="lvnext"><b>5회</b>만 더 참여하면 <b>임당유니콘파크 입주 우대</b> 혜택이 열려요</p>
+   </section>
+   <section class="box">
+     <div class="bh"><h2>참여 혜택</h2></div>
+     <div class="perk done"><span class="pk">1회</span><div class="c"><b>새싹 대추</b><span>대추챗 앱 프로필 배지 · 다음 대추챗 우선 배정</span></div><span class="pill ok">받음</span></div>
+     <div class="perk done"><span class="pk">5회</span><div class="c"><b>익은 대추</b><span>임당유니콘파크 특강 우선 신청 · 선배 창업가 1:1 멘토링 1회</span></div><span class="pill ok">받음</span></div>
+     <div class="perk"><span class="pk">10회</span><div class="c"><b>황금 대추</b><span>임당유니콘파크 입주 우대 · 대회 ② ‘경산에 창업’ 서류 가점</span></div><span class="pill gray">5회 남음</span></div>
+   </section>
+   <section class="box">
+     <div class="cell"><div class="c"><b>만난 창업자</b><span>로테이션 · 1:1 포함</span></div><span style="font-weight:700">18명</span></div>
+     <div class="cell"><div class="c"><b>저장한 창업정보</b></div><span style="font-weight:700" id="bmCount">0개</span></div>
+   </section></div>
+
+  </div>
+
+  <nav class="tabs">
+    <button class="tab on" data-p="home" onclick="go('home')"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>홈</button>
+    <button class="tab" data-p="chat" onclick="go('chat')"><svg viewBox="0 0 24 24"><path d="M4.5 9h13v4.5a6.5 6.5 0 0 1-13 0z"/><path class="nf" d="M17.5 10.5c2.8 0 2.8 4.5-.5 4.5"/></svg>대추챗</button>
+    <button class="tab" data-p="event" onclick="go('event')"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path class="nf" d="M3.5 10h17M8 3v4M16 3v4"/></svg>행사</button>
+    <button class="tab" data-p="dash" onclick="go('dash')"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>창업정보</button>
+    <button class="tab" data-p="my" onclick="go('my')"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.2-3.8 4.3-5.5 8-5.5s6.8 1.7 8 5.5"/></svg>마이</button>
+  </nav>
+  <div class="toast" id="toast"></div>
+  <div class="hbar"></div>
+ </div>
+</div>
+<p class="cap">대추챗 앱 프로토타입 · 화면의 사람·일정·공고는 예시입니다</p>
+
+<script>
+var EV=[
+ {c:'#5E1A14',k:'대추챗 데이',t:'3월 대추챗 데이',d:'3.10 (수) 14:00',n:'47명 신청'},
+ {c:'#A8322A',k:'특강',t:'지원사업 사업계획서, 이렇게 씁니다',d:'3.19 (금) 19:00',n:'82명 신청'},
+ {c:'#8A5A1E',k:'오픈 오피스',t:'입주기업 오픈 오피스 데이',d:'3.26 (금) 15:00',n:'29명 신청'},
+ {c:'#8A5A1E',k:'대회',t:'경산 대추 디저트 대회 예선',d:'4.2 (금) 13:00',n:'카페·일반·대학 식품전공'},
+ {c:'#3B2219',k:'IR',t:'초기 창업팀 IR 피칭데이',d:'4.16 (금) 15:00',n:'12팀 발표'}
+];
+var DA=[
+ {d:'D-7',k:'입주 모집',t:'2027년 1차 입주기업 모집',p:'예비창업자 · 창업 7년 이내'},
+ {d:'D-12',k:'지원사업',t:'초기 스타트업 시제품 제작 지원',p:'최대 1,000만 원 · 20개사'},
+ {d:'D-20',k:'교육',t:'투자유치 실전반 4기',p:'IR 자료 작성 · 모의 피칭'},
+ {d:'상시',k:'멘토링',t:'법률·세무·특허 1:1 멘토링',p:'입주기업 외 신청 가능',s:1}
+];
+var applied={},marked={};
+function evCard(e,i){return '<div class="evc"><div class="th" style="background:'+e.c+'"><small>'+e.k+'</small><b>'+e.t+'</b></div><div class="dt">'+e.d+'</div><div class="ct">'+e.n+'</div><button class="ap" data-e="'+i+'">신청</button></div>'}
+function evCell(e,i){var p=e.d.split(' ');return '<div class="cell"><div class="cal"><small>'+p[0].split('.')[0]+'월</small><b>'+p[0].split('.')[1]+'</b></div><div class="c"><b>'+e.t+'</b><span>'+e.k+' · '+p.slice(1).join(' ')+' · '+e.n+'</span></div><button class="pill gray ap2" data-e="'+i+'">신청</button></div>'}
+function annRow(a,i){return '<div class="ann"><div class="c"><div class="top"><span class="dday'+(a.s?' soft':'')+'">'+a.d+'</span><span>'+a.k+'</span></div><b>'+a.t+'</b><p>'+a.p+'</p></div><button class="bm" data-m="'+i+'" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></div>'}
+evRow.innerHTML=EV.slice(0,4).map(evCard).join('');
+evList.innerHTML=EV.map(evCell).join('');
+dashHome.innerHTML=DA.slice(0,3).map(annRow).join('');
+dashAll.innerHTML=DA.map(annRow).join('');
+
+function sync(){
+ document.querySelectorAll('.ap').forEach(function(b){var on=!!applied[b.dataset.e];b.classList.toggle('on',on);b.textContent=on?'신청완료':'신청'});
+ document.querySelectorAll('.ap2').forEach(function(b){var on=!!applied[b.dataset.e];b.className='pill ap2 '+(on?'ok':'gray');b.textContent=on?'신청완료':'신청'});
+ document.querySelectorAll('.bm').forEach(function(b){b.classList.toggle('on',!!marked[b.dataset.m])});
+ bmCount.textContent=Object.keys(marked).filter(function(k){return marked[k]}).length+'개';
+}
+document.addEventListener('click',function(e){
+ var a=e.target.closest('[data-e]');if(a){var i=a.dataset.e;applied[i]=!applied[i];sync();toast(applied[i]?'신청했어요':'신청을 취소했어요');return}
+ var m=e.target.closest('[data-m]');if(m){var k=m.dataset.m;marked[k]=!marked[k];sync();toast(marked[k]?'저장했어요':'저장을 취소했어요');return}
+ var w=e.target.closest('#why button');if(w){w.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===w)});toast('다음 매칭에 반영할게요');return}
+ var s=e.target.closest('#seg button');if(s){s.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===s)})}
+});
+function decide(v){var r=document.getElementById('req');r.classList.remove('s-ok','s-no');if(v)r.classList.add('s-'+v);
+ var p=document.querySelector('[data-sync]');
+ if(v==='ok'){p.className='pill ok';p.textContent='확정';toast('참여 확정! 캘린더에 추가됐어요')}
+ else if(v==='no'){p.className='pill gray';p.textContent='거절'}
+ else{p.className='pill new';p.textContent='응답 필요';document.querySelectorAll('#why button').forEach(function(x){x.classList.remove('on')})}}
+function go(p){document.querySelectorAll('.page').forEach(function(x){x.classList.toggle('on',x.id==='p-'+p)});document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.p===p)});scroll.scrollTop=0}
+
+/* 잠금화면 → 알림 → 앱 */
+(function(){var d=new Date(),days=['일','월','화','수','목','금','토'];
+ document.getElementById('lkDate').textContent=(d.getMonth()+1)+'월 '+d.getDate()+'일 '+days[d.getDay()]+'요일';
+ function tick(){var n=new Date();var t=n.getHours()+':'+String(n.getMinutes()).padStart(2,'0');document.getElementById('lkTime').textContent=t;document.getElementById('sbTime').textContent=t}
+ tick();setInterval(tick,10000);
+ setTimeout(function(){document.getElementById('noti').classList.add('show');if(navigator.vibrate)navigator.vibrate(40)},900);
+})();
+function openApp(){var l=document.getElementById('lock'),sp=document.getElementById('splash'),sc=l.parentNode;
+ sp.classList.add('on');l.classList.add('gone');setTimeout(function(){l.style.display='none'},520);
+ setTimeout(function(){sp.classList.add('out');sc.classList.add('opening');setTimeout(function(){sp.style.display='none'},420)},1900)}
+
+/* 홈 상단 스와이프: 점 표시 + 마우스 드래그 */
+(function(){var sw=document.getElementById('swipe'),dots=document.querySelectorAll('#sdots i');if(!sw)return;
+ sw.addEventListener('scroll',function(){var w=sw.firstElementChild.offsetWidth+10;var k=Math.round(sw.scrollLeft/w);dots.forEach(function(d,i){d.classList.toggle('on',i===k)})},{passive:true});
+ var down=false,sx=0,sl=0,moved=false;
+ sw.addEventListener('mousedown',function(e){down=true;moved=false;sx=e.pageX;sl=sw.scrollLeft;sw.classList.add('drag')});
+ window.addEventListener('mousemove',function(e){if(!down)return;var dx=e.pageX-sx;if(Math.abs(dx)>4)moved=true;sw.scrollLeft=sl-dx});
+ window.addEventListener('mouseup',function(){if(!down)return;down=false;sw.classList.remove('drag');var w=sw.firstElementChild.offsetWidth+10;sw.scrollTo({left:Math.round(sw.scrollLeft/w)*w,behavior:'smooth'})});
+ sw.addEventListener('click',function(e){if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+})();
+document.addEventListener('click',function(e){var b=e.target.closest('[data-tg]');if(!b)return;var t=b.dataset.tg.split('|');var on=!b.classList.contains('on');b.classList.toggle('on',on);b.textContent=on?t[0]:t[1];toast(on?t[0]+'!':'취소했어요')});
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},1700)}
+</script>
+</body>
+</html>
