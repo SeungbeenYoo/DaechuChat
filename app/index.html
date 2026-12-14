@@ -187,7 +187,7 @@ button{font:inherit;letter-spacing:inherit;cursor:pointer;border:0;background:no
 
 /* DASH 목록 */
 .src{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--t3);margin:-6px 0 6px}
-.src i{width:18px;height:18px;border-radius:5px;background:#203A73;color:#fff;font-style:normal;font-size:7.5px;font-weight:800;display:grid;place-items:center}
+.src i{width:22px;height:18px;border-radius:5px;background:#5E1A14;color:#fff;font-style:normal;font-size:7.5px;font-weight:800;display:grid;place-items:center}
 .ann{display:flex;gap:12px;padding:13px 0;align-items:flex-start}
 .ann+.ann{border-top:1px solid var(--line)}
 .ann .c{flex:1}
@@ -560,8 +560,8 @@ button{font:inherit;letter-spacing:inherit;cursor:pointer;border:0;background:no
     </section>
 
     <section class="box">
-      <div class="bh"><h2>DASH 창업정보</h2><button onclick="go('dash')">전체보기<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
-      <div class="src"><i>DASH</i>대구스케일업허브 공고</div>
+      <div class="bh"><h2>경산 창업정보</h2><button onclick="go('dash')">전체보기<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      <div class="src"><i>경산</i>임당유니콘파크 · 영남대 · 경북창경센터</div>
       <div id="dashHome"></div>
     </section>
    </div>
@@ -588,7 +588,7 @@ button{font:inherit;letter-spacing:inherit;cursor:pointer;border:0;background:no
    <div class="page" id="p-event"><section class="box"><div class="bh"><h2>임당유니콘파크 행사</h2></div><div id="evList"></div></section></div>
 
    <!-- DASH -->
-   <div class="page" id="p-dash"><section class="box"><div class="bh"><h2>DASH 창업정보</h2></div><div class="src"><i>DASH</i>대구스케일업허브 · 대구창조경제혁신센터</div><div id="dashAll"></div></section></div>
+   <div class="page" id="p-dash"><section class="box"><div class="bh"><h2>경산 창업정보</h2></div><div class="src"><i>경산</i>경산시 · 임당유니콘파크 · 영남대 YUnicorn · 경북창경센터 경산</div><div id="dashAll"></div></section></div>
 
    <!-- 마이 -->
    <div class="page" id="p-my"><section class="box">
@@ -639,10 +639,11 @@ var EV=[
  {c:'#3B2219',k:'IR',t:'초기 창업팀 IR 피칭데이',d:'4.16 (금) 15:00',n:'12팀 발표'}
 ];
 var DA=[
- {d:'D-7',k:'입주 모집',t:'2027년 1차 입주기업 모집',p:'예비창업자 · 창업 7년 이내'},
- {d:'D-12',k:'지원사업',t:'초기 스타트업 시제품 제작 지원',p:'최대 1,000만 원 · 20개사'},
- {d:'D-20',k:'교육',t:'투자유치 실전반 4기',p:'IR 자료 작성 · 모의 피칭'},
- {d:'상시',k:'멘토링',t:'법률·세무·특허 1:1 멘토링',p:'입주기업 외 신청 가능',s:1}
+ {d:'D-7',k:'임당유니콘파크 · 입주',t:'2027년 1차 입주기업 모집',p:'예비창업자 · 창업 7년 이내'},
+ {d:'D-10',k:'영남대 YUnicorn · 공모',t:'지역문제 해결 창업 아이디어 공모',p:'경산 소재 대학생 · 팀 단위'},
+ {d:'D-14',k:'경북창경센터 경산 · 교육',t:'예비창업자 사업계획서 실전반',p:'모두의 창업 준비 · 4주 과정'},
+ {d:'D-21',k:'경산시 · 지원사업',t:'청년 로컬 창업 지원',p:'경산 거주·재학 청년 · 시제품·홍보비'},
+ {d:'상시',k:'대추챗 · 공유',t:'대추챗에서 나눈 꿀팁 모음',p:'참여자가 올린 지원사업 후기·자료',s:1}
 ];
 var applied={},marked={};
 function evCard(e,i){return '<div class="evc"><div class="th" style="background:'+e.c+'"><small>'+e.k+'</small><b>'+e.t+'</b></div><div class="dt">'+e.d+'</div><div class="ct">'+e.n+'</div><button class="ap" data-e="'+i+'">신청</button></div>'}
